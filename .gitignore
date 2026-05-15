@@ -1,0 +1,18 @@
+# SpringBoot 后端忽略
+backend/target/
+backend/build/
+backend/*.class
+backend/*.jar
+backend/.idea/
+backend/*.iml
+
+# Vue 前端忽略
+frontend/node_modules/
+frontend/dist/
+frontend/.vscode/
+frontend/node_modules/
+frontend/npm-debug.log
+
+# 系统通用
+.DS_Store
+*.log
